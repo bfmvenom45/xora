@@ -1,12 +1,191 @@
-# React + Vite
+# Xora - Landing Page для SaaS-продукта
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Современная и адаптивная landing page для видеоредактора Xora AI, созданная с использованием React, Vite и Tailwind CSS.
 
-Currently, two official plugins are available:
+## 🚀 Особенности проекта
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Современный дизайн** - Элегантный темный интерфейс с градиентами и анимациями
+- **Полная адаптивность** - Отзывчивый дизайн для всех устройств (desktop, tablet, mobile)
+- **Плавная навигация** - Smooth scroll между секциями с помощью react-scroll
+- **Интерактивные компоненты** - Анимированные кнопки, аккордеон FAQ, каунтеры цен
+- **Производительность** - Быстрая загрузка благодаря Vite и оптимизированным ресурсам
 
-## Expanding the ESLint configuration
+## 🛠 Технологии
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend Framework**: React 19.1.0
+- **Build Tool**: Vite 7.0.4
+- **Styling**: Tailwind CSS 3.4.17
+- **Animations**: CSS transitions и custom utilities
+- **Navigation**: React Scroll для плавной прокрутки
+- **Counter Effects**: React CountUp
+- **Accordion**: React SlideDown
+- **Code Quality**: ESLint
+
+## 📋 Структура проекта
+
+```
+xora-page/
+├── public/                 # Статические файлы
+│   ├── images/            # Изображения и иконки
+│   └── favicon.ico        # Фавикон
+├── src/
+│   ├── components/        # Переиспользуемые компоненты
+│   │   ├── Button.jsx     # Кастомная кнопка с анимациями
+│   │   ├── FaqItem.jsx    # Элемент FAQ с аккордеоном
+│   │   ├── Marker.jsx     # SVG маркер
+│   │   └── TestimonialItem.jsx  # Карточка отзыва
+│   ├── sections/          # Секции страницы
+│   │   ├── Hero.jsx       # Главная секция
+│   │   ├── Features.jsx   # Описание возможностей
+│   │   ├── Pricing.jsx    # Планы и цены
+│   │   ├── Faq.jsx        # Часто задаваемые вопросы
+│   │   ├── Testimonials.jsx # Отзывы клиентов
+│   │   ├── Download.jsx   # Загрузка приложения
+│   │   ├── Header.jsx     # Навигация
+│   │   └── Footer.jsx     # Подвал
+│   ├── constants/         # Данные и конфигурация
+│   │   └── index.jsx      # Массивы данных для компонентов
+│   ├── App.jsx           # Главный компонент
+│   ├── main.jsx          # Точка входа
+│   └── index.css         # Глобальные стили и утилиты
+├── tailwind.config.js    # Конфигурация Tailwind
+├── vite.config.js        # Конфигурация Vite
+└── package.json          # Зависимости проекта
+```
+
+## 🎨 Дизайн-система
+
+### Цветовая палитра
+- **Primary**: p1-p5 (голубые и фиолетовые оттенки)
+- **Secondary**: s1-s5 (темные оттенки для фона)
+- **Градиенты**: g1-g9 (кастомные градиенты)
+
+### Типографика
+- **Заголовки**: h1-h6 с кастомными размерами
+- **Текст**: body-1, body-2, body-3
+- **Мелкий текст**: base, small-1, small-2
+
+### Компоненты
+- **Кнопки**: Анимированные с эффектами свечения
+- **Карточки**: С градиентными рамками и тенями
+- **Навигация**: Фиксированная с эффектом размытия при скролле
+
+## 🚀 Быстрый старт
+
+### Требования
+- Node.js 16.0.0 или выше
+- npm или yarn
+
+### Установка
+
+1. **Клонируйте репозиторий:**
+```bash
+git clone <your-repository-url>
+cd xora-page
+```
+
+2. **Установите зависимости:**
+```bash
+npm install
+```
+
+3. **Запустите проект в режиме разработки:**
+```bash
+npm run dev
+```
+
+4. **Откройте браузер:**
+Перейдите по адресу [http://localhost:5173](http://localhost:5173)
+
+### Доступные команды
+
+```bash
+# Разработка
+npm run dev          # Запуск dev-сервера
+
+# Сборка
+npm run build        # Сборка для продакшена
+npm run preview      # Превью собранного проекта
+
+# Линтинг
+npm run lint         # Проверка кода ESLint
+```
+
+## 📱 Секции страницы
+
+1. **Hero** - Главный экран с призывом к действию
+2. **Features** - Основные возможности продукта
+3. **Pricing** - Планы подписки с переключателем месяц/год
+4. **FAQ** - Часто задаваемые вопросы с аккордеоном
+5. **Testimonials** - Отзывы довольных клиентов
+6. **Download** - Ссылки на скачивание для разных платформ
+7. **Footer** - Контакты и социальные сети
+
+## 🎯 Ключевые компоненты
+
+### Button
+Универсальная кнопка с поддержкой:
+- Иконок
+- Анимаций при наведении
+- Режимов ссылки и кнопки
+
+### FaqItem
+Элемент FAQ с:
+- Плавной анимацией раскрытия
+- Кастомной иконкой
+- Hover-эффектами
+
+### Pricing
+Интерактивная секция с:
+- Переключателем тарифов
+- Анимированными счетчиками
+- Адаптивной сеткой
+
+## 🌐 Адаптивность
+
+Проект полностью адаптивен с брейкпоинтами:
+- **Mobile**: < 768px
+- **Tablet**: 768px - 1024px  
+- **Desktop**: > 1024px
+
+## 📦 Зависимости
+
+### Основные
+- `react` - UI библиотека
+- `react-dom` - DOM рендеринг
+- `react-scroll` - Плавная прокрутка
+- `clsx` - Условные CSS классы
+- `react-countup` - Анимация счетчиков
+- `react-slidedown` - Анимация аккордеона
+
+### Разработка
+- `vite` - Сборщик
+- `tailwindcss` - CSS фреймворк
+- `eslint` - Линтер кода
+- `autoprefixer` - Автопрефиксы CSS
+
+## 🚀 Деплой
+
+### Сборка для продакшена
+```bash
+npm run build
+```
+
+Собранные файлы будут в папке `dist/`
+
+### Рекомендуемые платформы
+- **Vercel** - Автоматический деплой
+- **Netlify** - Простой статический хостинг
+- **GitHub Pages** - Бесплатный хостинг
+
+## 📄 Лицензия
+
+MIT License - используйте свободно для личных и коммерческих проектов.
+
+## 👨‍💻 Автор
+
+**Oleksandr** - Frontend Developer
+
+---
+
+*Этот проект создан как демонстрация современных веб-технологий и лучших практик React-разработки.*
