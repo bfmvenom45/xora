@@ -5,7 +5,7 @@ Modern and responsive landing page for Xora AI video editor, built with React, V
 > **Tutorial Source**: This project was created following the comprehensive tutorial from [JavaScript Mastery YouTube channel](https://www.youtube.com/watch?v=ukiGFmZ32YA&t=2s&ab_channel=JavaScriptMastery). The tutorial covers modern React development practices, advanced Tailwind CSS techniques, and responsive design principles.
 
 ## 🔗 Live Demo
-[View Live Demo](https://your-deployed-site-url.vercel.app) *(будет добавлено после деплоя)*
+[View Live Demo](https://xora-page-r4eyctsyo-bfmvenom45s-projects.vercel.app)
 
 ## 🚀 Project Features
 
